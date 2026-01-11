@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: #112D4E;    
+}
+
+
+.navbar {
+    background-color: #F9F7F7;
+}
+
+.navbar-brand {
+    color: #112D4E;
+    font-family: "Fugaz One";
+    font-size: 34px;
+    margin-right: 85px;
+}
+
+.header-dropdown {
+    color: #3F72B0;
+    font-family: "Lato";
+    font-size: 24px;
+    margin-left: 50px;
+}
+
+
+.container-main{
+    border-radius: 25px;
+    height: 400px;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.top-column{
+    background-color: #6E3FAF;
+    margin-top: 6%;
+}
+
+.middle-column{
+    background-color: #2D9649;
+    margin-top: 9.5%;
+}
+
+.bottom-column{
+    background-color: #BABA77;
+    margin-top: 9.5%;
+}
+
+h3 {
+    padding-top: 15px;
+    margin-left: 20px;
+    color: #F9F7F7;
+    font-family: "Fugaz One";
+    font-size: 25px;
+}
+
+.container-footer {
+    background-color: #3F72AF;
+    margin-top: 60px;
+}
+
+h4{
+    color: #F9F7F7;
+    font-family: "Fugaz One";
+    font-size: 34px;
+    margin-left: 75px;
+
+}
+
+.footer-link {
+    color: #F9F7F7;
+    font-family: "Lato";
+    font-size: 24px;
+    justify-content: center;
+    margin-right: 80px;
+
+}
+
+.footer-search {
+    margin-left: 70px;
+}
+
+.search-button{
+    margin-right: 70px;
+    border-color: #F9F7F7;
+    color: #F9F7F7;
+    
+}
